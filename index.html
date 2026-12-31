@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101827" />
+  <title>LevelUp 2027 — 120-Day Engineering Journey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#overview"><span class="brand-mark">L</span><span>LevelUp <small>2027</small></span></a>
+      <div class="side-label">WORKSPACE</div>
+      <nav id="nav">
+        <button class="nav-link active" data-view="overview"><span>◫</span> Overview</button>
+        <button class="nav-link" data-view="roadmap"><span>⌘</span> Learning roadmap</button>
+        <button class="nav-link" data-view="tasks"><span>✓</span> Daily tasks</button>
+        <button class="nav-link" data-view="journal"><span>▤</span> Learning journal</button>
+        <button class="nav-link" data-view="blockers"><span>◎</span> Confusion & focus</button>
+        <button class="nav-link" data-view="applications"><span>↗</span> Applications</button>
+        <button class="nav-link" data-view="review"><span>◷</span> Weekly review</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="mini-avatar">D</div><div><strong>My workspace</strong><small>Personal learning tracker</small></div></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div><div class="eyebrow">YOUR PERSONAL LEARNING OS</div><h1 id="pageTitle">Overview</h1></div><div class="top-actions"><span class="date-chip" id="todayLabel"></span><button class="btn btn-primary" id="quickAdd">＋ Add task</button></div></header>
+      <section id="content"></section>
+      <footer>Built for consistent progress, not perfect days. <span>Your data stays in this browser.</span></footer>
+    </main>
+  </div>
+  <dialog id="taskDialog"><form method="dialog" id="taskForm"><div class="dialog-head"><div><div class="eyebrow">PLAN YOUR WORK</div><h2>Add a task</h2></div><button class="icon-btn" value="cancel" aria-label="Close">✕</button></div><label>Task title<input name="title" required placeholder="e.g. Solve two sliding window problems"></label><div class="form-row"><label>Track<select name="track"><option>DSA</option><option>Software Engineering</option><option>AI / ML</option><option>Communication</option><option>Career</option></select></label><label>Duration (minutes)<input name="minutes" type="number" min="5" max="600" value="45"></label></div><label>Date<input name="date" type="date" required></label><div class="dialog-actions"><button class="btn btn-quiet" value="cancel">Cancel</button><button class="btn btn-primary" id="saveTask" value="default">Save task</button></div></form></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
